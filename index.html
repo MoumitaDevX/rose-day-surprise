@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Rose Day ❤️</title>
+
+  <!-- Romantic Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- OPEN OVERLAY -->
+<div class="overlay" onclick="openSurprise()">
+  <h1>Tap to open your Rose Day surprise 🌹</h1>
+</div>
+
+<!-- MAIN CONTENT -->
+<section class="main hidden">
+  <h1 class="title">Happy Rose Day, Argha ❤️</h1>
+  <p class="subtitle">This rose is not just a flower… it’s my love.</p>
+
+  <div class="message" id="message"></div>
+
+  <div class="btn-group">
+    <button class="toggle-btn" onclick="toggleNight()">🌙 Night</button>
+  </div>
+
+  <div class="memory-frame">
+    <p>Forever us 💕</p>
+    <span>— Moumita & Argha</span>
+  </div>
+</section>
+
+<!-- 💖 POPUP (STARTS HIDDEN) -->
+<div class="popup-overlay" id="lovePopup">
+  <div class="popup-card">
+    <button class="close-btn" onclick="closePopup()">×</button>
+    <div class="heart">❤️</div>
+    <h2>I Love You</h2>
+    <p>Not just today,<br>but every single day 💕</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
